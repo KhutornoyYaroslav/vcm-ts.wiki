@@ -1,1 +1,1 @@
-The coding scheme is shown on the figure 1.
+The coding scheme is shown in the figure 1.
